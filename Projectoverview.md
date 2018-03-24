@@ -11,6 +11,6 @@
 
 ### Further information about IoTPF
 
-* [[Building with Android SDK|Building with Android SDK]]
+* [[What is IoTPF|What is IoTPF]]
 * [[Run on Realdata-Mode|Run on Realdata-Mode]]
 * [[Run on Simulation|Run on Simulation]]
