@@ -12,5 +12,5 @@
 ### Further information about IoTPF
 
 * [[What is IoTPF|What is IoTPF]]
-* [[Run on Realdata-Mode|Run on Realdata-Mode]]
+* [[Particle Photon|Particle Photon and all about it]]
 * [[Run on Simulation|Run on Simulation]]
