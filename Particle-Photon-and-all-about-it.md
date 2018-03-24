@@ -30,7 +30,7 @@ If you are not sure or your Particle Photon has Internet connectivity problems, 
 - [Battery](https://www.adafruit.com/product/1578)
 - [Micro Lipo](https://www.adafruit.com/product/1904)
 
-> These are components mostly needed for learning and reproducing Valerio One project. After these components are connected and whole system is set up from Android, Particle and Losant side, system should be fully functional. Valerio one hardware prototype has a few additional components that are not fully utilized through the version of the system prototype explained in this documented. However, all components of the hardware prototype will be listed in the respective documentation page.
+> These are components mostly needed for learning about a sample Particle project. After these components are connected and whole system is set up from Android, Particle and Losant side, system should be fully functional. The hardware prototype has a few additional components that are not fully utilized through the version of the system prototype explained in this documented. However, all components of the hardware prototype will be listed in the respective documentation page.
 
 - [x] Prerequisite for the project
 - [X] Buy Photon and Photon Kit
@@ -70,34 +70,14 @@ If you are not sure or your Particle Photon has Internet connectivity problems, 
 - [X] Create Account on particle.io
 - [X] Setup Particle photon
 - [X] Web IDE & Desktop IDE
-- [ ] Obstacles that might occur
 
 ***
-
-#### Step 6. [Obstacles that might occur](https://github.com/Dzefris/ValerioOneDocumentation/wiki/3.-Particle#step-6-obstacles-that-might-occur)
-
-1. **Internet Problem!** 
-This device needs 2.4GHz WiFi connection with as little as possible proxies.
-MSW & Bosch Wi-fi Full Access does not work for it.
-
-**Solution no. 1** is MikroTik device. That can be ordered like [this](https://connect.bosch.com/wikis/home?lang=en-us#!/wiki/Wf217e52fae69_4a26_97b9_28a4058a98a2/page/Pilot%20-%20Certified%20BTIA%20Router%20Catalogue).
-
-> **Notice** *that MikroTik at the time of this documentation being written supports just 5.0GHz Wi-Fi connection.
-Since this is official Bosch pilot project for Internet connection for IoT devices, there is an announcement that in near future MikroTik will be 2.4GHz capable.
-In this project this was solved by connecting [hotspot device](https://www.hootoo.com/hootoo-tripmate-ht-tm05-wireless-router.html)(capable of 2.4GHz and Ethernet connection) to MikroTik router over Ethernet cable.*
-
-**Solution no. 2** Use your [smartphone as the hotspot](https://www.pcmag.com/article2/0,2817,2481374,00.asp).
-
-2. **MikroTik Port Problem**
-
-Probably after regular installation and setting up of your MikroTik router you will still go across Internet connectivity problem. It's recommended to **order SCLab port clearing** by sending Email to MSW. Unfortunately, port clearing might take up to 15 business days.
 
 - [x] Prerequisite for the project
 - [X] Buy Photon and Photon Kit
 - [X] Create Account on particle.io
 - [X] Setup Particle photon
 - [X] Web IDE & Desktop IDE
-- [X] Obstacles that might occur
 
 For more information about **troubleshooting** visit [Particle Community](https://community.particle.io).
 
