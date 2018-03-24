@@ -1,0 +1,2 @@
+An IoT Prototyping Framework (IoTPF)
+With the IoT Prototyping Framework (IoTPF) the capability should be given to create IoT prototypes with the embedded prototyping board particle photon. This full-stack Internet of Things (IoT) device platform allows connecting directly sensors or non-connected devices to the web. The IoTPF implements the same logic as the SSF, without the ability to emulate the particle device on a local computer.
