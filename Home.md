@@ -1,4 +1,4 @@
-# Welcome to the `IoT Prototyping Framework` wiki!
+# Welcome to the `IoT Prototyping Framework` wiki! #
 
 ### Here you will find a hands-on How-To-Work with the IoTPF Guideline ###
 
