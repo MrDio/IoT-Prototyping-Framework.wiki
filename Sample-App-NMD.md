@@ -1,0 +1,2 @@
+### A sample application (based on IoTPF) called Noise and Movement Detector (NMD)
+The application called Noise and Movement Detector (short NDM) serves as an example for an IoTPF implementation. NMD is based on the idea, to detect noise and movement (e.g. in for a use case as theft protection or baby phone etc.) of the environment the particle photon board is placed. The application can switch between four states (shown in Figure 3). Each states submits an event, which can be consumed by a cloud-application, triggering a notification or a user defined process.
