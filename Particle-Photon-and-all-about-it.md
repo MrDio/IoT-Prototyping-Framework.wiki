@@ -8,8 +8,6 @@ Requirements:
 - WiFi 2.4GHz
 - Proxy free or with as little proxies as possible
 
-If you are not sure or your Particle Photon has Internet connectivity problems, please check [Step 6. Obstacles that might occur](https://github.com/Dzefris/ValerioOneDocumentation/wiki/3.-Particle#step-6-obstacles-that-might-occur)
-
 - [x] Prerequisite for the project
 - [ ] Buy Photon and Photon Kit
 - [ ] Create Account on particle.io
@@ -19,7 +17,7 @@ If you are not sure or your Particle Photon has Internet connectivity problems, 
 
 ***
 
-#### Step 2. [Buy Hardware](https://github.com/Dzefris/ValerioOneDocumentation/wiki/3.-Particle#step-2-buy-hardware)
+#### Step 2. [Buy Hardware](https://github.com/MrDio/IoT-Prototyping-Framework/wiki/Particle-Photon-and-all-about-it#step-2-buy-hardware)
 
 - [Particle Photon](https://store.particle.io/collections/photon)
 - [Particle Maker Kit](https://store.particle.io/collections/photon)
