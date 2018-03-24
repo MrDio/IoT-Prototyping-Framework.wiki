@@ -12,5 +12,5 @@
 ### Further information about IoTPF
 
 * [[What is IoTPF|What is IoTPF]]
-* [[Particle Photon|Particle Photon and all about it]]
+* [[Particle Photon|Particle Photon - all about it]]
 * [[Sample Application NMD|Sample App NMD]]
